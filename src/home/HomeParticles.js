@@ -19,9 +19,9 @@ const SlideList = [
     {
         textPosition: 'text-center',
         category: '',
-        title: 'Creative One Page',
+        title: 'Agencja kreatywna',
         description: 'There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration.',
-        buttonText: 'Contact Us',
+        buttonText: 'Kontakt',
         buttonLink: '/contact'
     }
 ]
@@ -117,15 +117,14 @@ class HomeParticles extends Component{
                         </div>
                         <div className="header-right">
                             <nav className="mainmenunav d-lg-block">
-                                <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team','testimonial','blog', 'contact']} currentClassName="is-current" offset={-200}>
+                                <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team','testimonial', 'contact']} currentClassName="is-current" offset={-200}>
                                     <li><a href="#home">Home</a></li>
-                                    <li><a href="#service">Service</a></li>
-                                    <li><a href="#about">About</a></li>
+                                    <li><a href="#service">Usługi</a></li>
+                                    <li><a href="#about">O nas</a></li>
                                     <li><a href="#portfolio">Portfolio</a></li>
                                     <li><a href="#team">Team</a></li>
-                                    <li><a href="#testimonial">Testimonial</a></li>
-                                    <li><a href="#blog">Blog</a></li>
-                                    <li><a href="#contact">Contact</a></li>
+                                    <li><a href="#testimonial">Opinie</a></li>
+                                    <li><a href="#contact">Kontakt</a></li>
                                 </Scrollspy>
                             </nav>
                             <div className="header-btn">
@@ -198,7 +197,7 @@ class HomeParticles extends Component{
                         <div className="row">
                             <div className="col-lg-6 col-12">
                                 <div className="section-title text-left mb--30">
-                                    <h2>Our Services</h2>
+                                    <h2>Nasze usługi</h2>
                                     <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
                                 </div>
                             </div>
@@ -225,13 +224,13 @@ class HomeParticles extends Component{
                                 <div className="col-lg-7">
                                     <div className="about-inner inner">
                                         <div className="section-title">
-                                            <h2 className="title">About Us</h2>
+                                            <h2 className="title">O nas</h2>
                                             <p className="description">There are many variations of passages of Lorem Ipsum available, but the majority have suffered <a href="#alteration">alteration</a> in some form, by injected humour, or randomised words which dont look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
                                         </div>
                                         <div className="row mt--30">
                                             <div className="col-lg-6 col-md-12 col-sm-12 col-12">
                                                 <div className="about-us-list">
-                                                    <h3 className="title">Who we are</h3>
+                                                    <h3 className="title">Kim jesteśmy?</h3>
                                                     <p>There are many vtions of passages of Lorem Ipsum available, but the majority have suffered.</p>
                                                 </div>
                                             </div>
@@ -257,7 +256,7 @@ class HomeParticles extends Component{
                             <div className="row">
                                 <div className="col-lg-6">
                                     <div className="section-title service-style--3 text-left mb--15 mb_sm--0">
-                                        <h2 className="title">Our Portfolio</h2>
+                                        <h2 className="title">Nasze portfolio</h2>
                                         <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
                                     </div>
                                 </div>
@@ -309,13 +308,15 @@ class HomeParticles extends Component{
                 </div>
                 {/* End CounterUp Area */}
 
+
+
                 {/* Start Team Area  */}
                 <div className="rn-team-area ptb--120 bg_color--1" id="team">
                     <div className="container">
                         <div className="row">
                             <div className="col-lg-6">
                                 <div className="section-title service-style--3 text-left mb--25 mb_sm--0">
-                                    <h2 className="title">Skilled Team</h2>
+                                    <h2 className="title">Nasz utalentowany zespół</h2>
                                     <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
                                 </div>
                             </div>
@@ -334,63 +335,12 @@ class HomeParticles extends Component{
                     </div>
                 </div>
                 {/* End Testimonial Area */}
-                
-
-                {/* Start Blog Area */}
-                <div className="rn-blog-area pt--120 pb--140 bg_color--1" id="blog">
-                    <div className="container">
-                        <div className="row align-items-end">
-                            <div className="col-lg-6">
-                                <div className="section-title text-left">
-                                    <h2>Latest News</h2>
-                                    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row mt--55 mt_sm--30 rn-slick-dot slick-space-gutter--15 slickdot--20 row--0">
-                            <div className="col-lg-12">
-                                <Slider {...slickDot}>
-                                    {PostList.map((value , i ) => (
-                                        <div className="blog blog-style--1" key={i}>
-                                            <div className="thumbnail">
-                                                <a href="/blog-details">
-                                                    <img src={`/assets/images/blog/blog-${value.images}.jpg`} alt="Blog Images"/>
-                                                </a>
-                                            </div>
-                                            <div className="content">
-                                                <p className="blogtype">{value.category}</p>
-                                                <h4 className="title"><a href="/blog-details">{value.title}</a></h4>
-                                                <div className="blog-btn">
-                                                    <a className="rn-btn text-white" href="/blog-details">Read More</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    ))}
-                                </Slider>
-                            </div>
-                        </div>    
-                    </div>    
-                </div>
-                {/* End Blog Area */}
 
                 {/* Start Contact Us */}
                 <div className="rn-contact-us ptb--120 bg_color--5" id="contact">
                     <Contact />
                 </div>
                 {/* End Contact Us */}
-
-
-                {/* Start Brand Area */}
-                <div className="rn-brand-area bg_color--1 ptb--120">
-                    <div className="container">
-                        <div className="row">
-                            <div className="col-lg-12">
-                                <BrandTwo />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                {/* End Brand Area */}
 
                  {/* Start Footer Style  */}
                  <FooterTwo />

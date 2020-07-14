@@ -127,11 +127,6 @@ class HomeParticles extends Component{
                                     <li><a href="#contact">Kontakt</a></li>
                                 </Scrollspy>
                             </nav>
-                            <div className="header-btn">
-                                <a className="rn-btn" href="https://themeforest.net/checkout/from_item/25457315?license=regular">
-                                    <span>buy now</span>
-                                </a>
-                            </div>
                             {/* Start Humberger Menu  */}
                             <div className="humberger-menu d-block d-lg-none pl--20">
                                 <span onClick={this.menuTrigger} className="menutrigger text-white"><FiMenu /></span>
@@ -299,7 +294,7 @@ class HomeParticles extends Component{
                         <div className="row">
                             <div className="col-lg-12">
                                 <div className="section-title text-center">
-                                    <h3 className="fontWeight500">Our Fun Facts</h3>
+                                    <h3 className="fontWeight500">Fun Facts</h3>
                                 </div>
                             </div>
                         </div>

@@ -22,7 +22,7 @@ const SlideList = [
         title: 'Agencja kreatywna',
         description: 'There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration.',
         buttonText: 'Kontakt',
-        buttonLink: '/contact'
+        buttonLink: '#contact'
     }
 ]
 

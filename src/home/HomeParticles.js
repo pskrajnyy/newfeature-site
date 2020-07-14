@@ -10,7 +10,7 @@ import CounterOne from "../elements/counters/CounterOne";
 import PricingTable from '../blocks/PricingTable';
 import TeamTwo from "../elements/Team";
 import BlogContent from "../elements/blog/BlogContent";
-import BrandTwo from "../elements/BrandTwo";
+// import BrandTwo from "../elements/BrandTwo";
 import Footer from "../component/footer/FooterTwo";
 import Contact from "../elements/contact/ContactTwo";
 import Helmet from "../component/common/Helmet";
@@ -79,7 +79,7 @@ class HomeParticles extends Component{
     }
     stickyHeader () {}
     render(){
-        const PostList = BlogContent.slice(0 , 5);
+        // const PostList = BlogContent.slice(0 , 5);
         
         window.addEventListener('scroll', function() {
             var value = window.scrollY;

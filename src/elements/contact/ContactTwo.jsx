@@ -8,6 +8,7 @@ class ContactTwo extends Component{
             rnEmail: '',
             rnSubject: '',
             rnMessage: '',
+            rnMoney: '',
         };
     }
     render(){
@@ -17,7 +18,7 @@ class ContactTwo extends Component{
                     <div className="row row--35 align-items-start">
                         <div className="col-lg-6 order-2 order-lg-1">
                             <div className="section-title text-left mb--50">
-                                <h2 className="title">Contact Us.</h2>
+                                <h2 className="title">Skontaktuj się.</h2>
                                 <p className="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto cupiditate aperiam neque.</p>
                             </div>
                             <div className="form-wrapper">
@@ -29,7 +30,7 @@ class ContactTwo extends Component{
                                             id="item01"
                                             value={this.state.rnName}
                                             onChange={(e)=>{this.setState({rnName: e.target.value});}}
-                                            placeholder="Your Name *"
+                                            placeholder="Imię i nazwisko *"
                                         />
                                     </label>
 
@@ -40,7 +41,7 @@ class ContactTwo extends Component{
                                             id="item02"
                                             value={this.state.rnEmail}
                                             onChange={(e)=>{this.setState({rnEmail: e.target.value});}}
-                                            placeholder="Your email *"
+                                            placeholder="Email *"
                                         />
                                     </label>
 
@@ -51,7 +52,7 @@ class ContactTwo extends Component{
                                             id="item03"
                                             value={this.state.rnSubject}
                                             onChange={(e)=>{this.setState({rnSubject: e.target.value});}}
-                                            placeholder="Write a Subject"
+                                            placeholder="Temat"
                                         />
                                     </label>
                                     <label htmlFor="item04">
@@ -61,10 +62,10 @@ class ContactTwo extends Component{
                                             name="message"
                                             value={this.state.rnMessage}
                                             onChange={(e)=>{this.setState({rnMessage: e.target.value});}}
-                                            placeholder="Your Message"
+                                            placeholder="Wiadomość"
                                         />
                                     </label>
-                                    <button className="rn-button-style--2 btn-solid" type="submit" value="submit" name="submit" id="mc-embedded-subscribe">Submit</button>
+                                    <button className="rn-button-style--2 btn-solid" type="submit" value="submit" name="submit" id="mc-embedded-subscribe">Wyślij</button>
                                 </form>
                             </div>
                         </div>

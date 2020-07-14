@@ -8,6 +8,8 @@ build site:
     expire_in: 1 week
     paths:
       - build
+  only:
+    - master
   
 deploy:
   image: alpine
@@ -15,3 +17,5 @@ deploy:
   script:
     - apk update -qq && apk add lftp
     - lftp -e "set ftp:ssl-allow no; open ftp.newfeature.pl; user $FTP_USERNAME $FTP_PASSWORD; mirror -X .* -X .*/ --reverse --verbose --delete build/ public_html/; bye"
+  only:
+    - master

@@ -19,7 +19,7 @@ class ContactTwo extends Component{
                         <div className="col-lg-6 order-2 order-lg-1">
                             <div className="section-title text-left mb--50">
                                 <h2 className="title">Skontaktuj się.</h2>
-                                <p className="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto cupiditate aperiam neque.</p>
+                                <p className="description">Napisz do nas aby otrzymać indywidualna wycenę dla twojego projektu!</p>
                             </div>
                             <div className="form-wrapper">
                                 <form>
@@ -56,9 +56,29 @@ class ContactTwo extends Component{
                                         />
                                     </label>
                                     <label htmlFor="item04">
+                                        <input
+                                            type="text"
+                                            name="phone"
+                                            id="item04"
+                                            value={this.state.rnPhone}
+                                            onChange={(e)=>{this.setState({rnPhone: e.target.value});}}
+                                            placeholder="Numer telefonu"
+                                        />
+                                    </label>
+                                    <label htmlFor="item05">
+                                        <input
+                                            type="number"
+                                            name="money"
+                                            id="item05"
+                                            value={this.state.rnMoney}
+                                            onChange={(e)=>{this.setState({rnMoney: e.target.value});}}
+                                            placeholder="Przewidywany budzet w PLN"
+                                        />
+                                    </label>
+                                    <label htmlFor="item06">
                                         <textarea
                                             type="text"
-                                            id="item04"
+                                            id="item06"
                                             name="message"
                                             value={this.state.rnMessage}
                                             onChange={(e)=>{this.setState({rnMessage: e.target.value});}}

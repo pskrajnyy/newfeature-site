@@ -7,7 +7,7 @@ import Particles from 'react-particles-js';
 import { FiChevronUp , FiX , FiMenu } from "react-icons/fi";
 import ServiceList from "../elements/service/ServiceList";
 import CounterOne from "../elements/counters/CounterOne";
-import Testimonial from "../elements/Testimonial";
+import PricingTable from '../blocks/PricingTable';
 import Team from "../elements/Team";
 import BlogContent from "../elements/blog/BlogContent";
 import BrandTwo from "../elements/BrandTwo";
@@ -117,13 +117,13 @@ class HomeParticles extends Component{
                         </div>
                         <div className="header-right">
                             <nav className="mainmenunav d-lg-block">
-                                <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team','testimonial', 'contact']} currentClassName="is-current" offset={-200}>
+                                <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team','pricing', 'contact']} currentClassName="is-current" offset={-200}>
                                     <li><a href="#home">Home</a></li>
                                     <li><a href="#service">Usługi</a></li>
                                     <li><a href="#about">O nas</a></li>
                                     <li><a href="#portfolio">Portfolio</a></li>
-                                    <li><a href="#team">Team</a></li>
-                                    <li><a href="#testimonial">Opinie</a></li>
+                                    <li><a href="#team">Zespół</a></li>
+                                    <li><a href="#pricing">Cennik</a></li>
                                     <li><a href="#contact">Kontakt</a></li>
                                 </Scrollspy>
                             </nav>
@@ -324,9 +324,9 @@ class HomeParticles extends Component{
                 {/* End Team Area  */}
 
                 {/* Start Testimonial Area */}
-                <div className="rn-testimonial-area bg_color--5 ptb--120" id="testimonial">
+                <div className="rn-testimonial-area bg_color--5 ptb--120" id="pricing">
                     <div className="container">
-                        <Testimonial />
+                        <PricingTable />
                     </div>
                 </div>
                 {/* End Testimonial Area */}

@@ -11,14 +11,6 @@ const PricingTable = () => {
         <>
             <PageHelmet pageTitle='Pricing Table' />
 
-            {/* Start Header Area  */}
-            <Header headertransparent="header--transparent" colorblack="color--black" logoname="logo.png" />
-            {/* End Header Area  */}
-            
-            {/* Start Breadcrump Area */}
-            <Breadcrumb title={'Pricing Table'}   />
-            {/* End Breadcrump Area */}
-
             {/* Start Page Wrapper  */}
             <main className="page-wrapper">
                 {/* Start Pricing Tbale Area  */}
@@ -124,10 +116,6 @@ const PricingTable = () => {
                 </ScrollToTop>
             </div>
             {/* End Back To Top */}
-            
-            {/* Start Footer Area  */}
-            <Footer />
-            {/* End Footer Area  */}
         </>
         
     )

@@ -9,7 +9,7 @@ import ServiceList from "../elements/service/ServiceList";
 import CounterOne from "../elements/counters/CounterOne";
 import PricingTable from '../blocks/PricingTable';
 import TeamTwo from "../elements/Team";
-import BlogContent from "../elements/blog/BlogContent";
+// import BlogContent from "../elements/blog/BlogContent";
 // import BrandTwo from "../elements/BrandTwo";
 import Footer from "../component/footer/FooterTwo";
 import Contact from "../elements/contact/ContactTwo";

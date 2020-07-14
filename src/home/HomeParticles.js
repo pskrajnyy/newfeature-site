@@ -305,7 +305,7 @@ class HomeParticles extends Component{
                         <div className="row">
                             <div className="col-lg-6">
                                 <div className="section-title service-style--3 text-left mb--25 mb_sm--0">
-                                    <h2 className="title">Nasz utalentowany zespół</h2>
+                                    <h2 className="title">Nasz zespół</h2>
                                     <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
                                 </div>
                             </div>

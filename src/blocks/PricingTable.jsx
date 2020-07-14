@@ -38,9 +38,6 @@ const PricingTable = () => {
                                                 <li><FiCheck /> UI/UX designs</li>
                                             </ul>
                                         </div>
-                                        <div className="pricing-footer">
-                                            <a className="rn-btn" href="#pricing">Purchase Now</a>
-                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -66,9 +63,6 @@ const PricingTable = () => {
                                                 <li><FiCheck /> UI/UX designs</li>
                                             </ul>
                                         </div>
-                                        <div className="pricing-footer">
-                                            <a className="rn-btn" href="#pricing">Purchase Now</a>
-                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -93,9 +87,6 @@ const PricingTable = () => {
                                                 <li><FiCheck /> Seo Friendly</li>
                                                 <li><FiCheck /> UI/UX designs</li>
                                             </ul>
-                                        </div>
-                                        <div className="pricing-footer">
-                                            <a className="rn-btn" href="#pricing">Purchase Now</a>
                                         </div>
                                     </div>
                                 </div>

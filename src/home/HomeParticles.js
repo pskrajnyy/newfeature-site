@@ -8,10 +8,10 @@ import { FiChevronUp , FiX , FiMenu } from "react-icons/fi";
 import ServiceList from "../elements/service/ServiceList";
 import CounterOne from "../elements/counters/CounterOne";
 import PricingTable from '../blocks/PricingTable';
-import Team from "../elements/Team";
+import TeamTwo from "../elements/Team";
 import BlogContent from "../elements/blog/BlogContent";
 import BrandTwo from "../elements/BrandTwo";
-import FooterTwo from "../component/footer/FooterTwo";
+import Footer from "../component/footer/FooterTwo";
 import Contact from "../elements/contact/ContactTwo";
 import Helmet from "../component/common/Helmet";
 
@@ -317,7 +317,7 @@ class HomeParticles extends Component{
                             </div>
                         </div>
                         <div className="row">
-                            <Team column="col-lg-4 col-md-6 col-sm-6 col-12" />
+                            <TeamTwo column="col-lg-4 col-md-6 col-sm-6 col-12" />
                         </div>
                     </div>
                 </div>
@@ -338,7 +338,7 @@ class HomeParticles extends Component{
                 {/* End Contact Us */}
 
                  {/* Start Footer Style  */}
-                 <FooterTwo />
+                 <Footer />
                 {/* End Footer Style  */}
                 
                 {/* Start Back To Top */}

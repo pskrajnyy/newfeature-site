@@ -19,9 +19,9 @@ const SlideList = [
     {
         textPosition: 'text-center',
         category: '',
-        title: 'Agencja kreatywna',
-        description: 'There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration.',
-        buttonText: 'Kontakt',
+        title: 'Software House New Feature ',
+        description: 'Przedstaw nam swój problem, a my znajdziemy rozwiązanie',
+        buttonText: 'Napisz do nas',
         buttonLink: '#contact'
     }
 ]

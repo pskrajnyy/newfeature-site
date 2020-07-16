@@ -1,36 +1,36 @@
 import React ,{ Component }from "react";
-import { FiCast , FiShoppingBag , FiBox , FiType, FiSmartphone, FiMonitor } from "react-icons/fi";
+import { FiShoppingBag , FiSmartphone, FiMonitor, FiCode, FiPenTool, FiPrinter } from "react-icons/fi";
 
 const ServiceList = [
     {
-        icon: <FiCast />,
-        title: 'Aplikacje Webowe',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
-    },
-    {
         icon: <FiMonitor />,
         title: 'Strony Internetowe',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
+        description: 'Tworzymy i projektujemy skuteczne, nowoczesne i responsywne strony internetowe.'
     },
     {
         icon: <FiShoppingBag />,
         title: 'Sklepy Internetowe',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
-    },
-    { 
-        icon: <FiType />,
-        title: 'Projekty graficzne',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
+        description: 'Tworzymy przynoszące dochód sklepy internetowe i systemy e-commerce.'
     },
     {
-        icon: <FiBox />,
-        title: 'Wordpress Development',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
+        icon: <FiCode />,
+        title: 'Dedykowane aplikacje www',
+        description: 'Stworzymy specjalnie dla Ciebie dedykowaną aplikację, dostosowaną do Toich potrzeb.'
     },
-    { 
+    {
         icon: <FiSmartphone />,
         title: 'Aplikacje mobilne',
-        description: 'I throw myself down among the tall grass by the stream as I lie close to the earth.'
+        description: 'Razem z nami możesz zaprojektować i wdrożyć w życie aplikację mobilną dla Twoich klientów.'
+    },
+    { 
+        icon: <FiPenTool />,
+        title: 'Projekty graficzne',
+        description: 'Projektujemy logo, wizytówki, ulotki i wiele wiele więcej. Podejmiemy się każdego projektu.'
+    },
+    { 
+        icon: <FiPrinter />,
+        title: 'Drukarnia',
+        description: 'Wydrukujemy dla Ciebie każdego rodzaju materiały poligraficzne. Wydrukujemy na wszystkim.'
     }
 ]
 

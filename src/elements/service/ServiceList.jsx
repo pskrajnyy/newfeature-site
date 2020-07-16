@@ -1,5 +1,5 @@
 import React ,{ Component }from "react";
-import { FiCast , FiShoppingBag , FiBox , FiType, FiSmartphone, FiMonitor, FiActivity, FiAirplay, FiAlertCircle, FiAlignCenter, FiAnchor, FiAperture, FiAtSign, FiCloud, FiCode, FiCreditCard, FiImage, FiLayers, FiLayout, FiPenTool, FiPrinter } from "react-icons/fi";
+import { FiShoppingBag , FiSmartphone, FiMonitor, FiCode, FiPenTool, FiPrinter } from "react-icons/fi";
 
 const ServiceList = [
     {

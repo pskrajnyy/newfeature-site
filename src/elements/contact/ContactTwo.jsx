@@ -1,4 +1,5 @@
 import React, { Component } from "react";
+import { FiHeadphones, FiMail } from "react-icons/fi";
 
 class ContactTwo extends Component{
     constructor(props){
@@ -16,7 +17,7 @@ class ContactTwo extends Component{
             <div className="contact-form--1">
                 <div className="container">
                     <div className="row row--35 align-items-start">
-                        <div className="col-lg-6 order-2 order-lg-1">
+                        <div className="col-lg-6 order-1 order-lg-1">
                             <div className="section-title text-left mb--50">
                                 <h2 className="title">Skontaktuj się.</h2>
                                 <p className="description">Napisz do nas aby otrzymać indywidualna wycenę dla twojego projektu!</p>
@@ -30,7 +31,7 @@ class ContactTwo extends Component{
                                             id="item01"
                                             value={this.state.rnName}
                                             onChange={(e)=>{this.setState({rnName: e.target.value});}}
-                                            placeholder="Imię i nazwisko *"
+                                            placeholder="Imię i nazwisko"
                                         />
                                     </label>
 
@@ -41,7 +42,7 @@ class ContactTwo extends Component{
                                             id="item02"
                                             value={this.state.rnEmail}
                                             onChange={(e)=>{this.setState({rnEmail: e.target.value});}}
-                                            placeholder="Email *"
+                                            placeholder="Email"
                                         />
                                     </label>
 
@@ -89,9 +90,31 @@ class ContactTwo extends Component{
                                 </form>
                             </div>
                         </div>
-                        <div className="col-lg-6 order-1 order-lg-2">
-                            <div className="thumbnail mb_md--30 mb_sm--30">
-                                <img src="/assets/images/about/about-6.jpg" alt="trydo"/>
+
+                        <div id="contact-icons" className="col-lg-6 order-2 order-lg-1">
+                            <div className="col-lg-12">
+                                <div className="rn-address">
+                                    <div className="icon">
+                                        <FiHeadphones />
+                                    </div>
+                                    <div className="inner">
+                                        <h4 className="title">Zadzwoń:</h4>
+                                        <p><a href="tel:660247705">Przemek: 660-247-705</a></p>
+                                        <p><a href="tel:792321813">Damian: 792-321-813</a></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="col-lg-12">
+                                <div className="rn-address">
+                                    <div className="icon">
+                                        <FiMail />
+                                    </div>
+                                    <div className="inner">
+                                    <h4 className="title">Napisz na e-mail:</h4>
+                                    <p><a href="mailto:kontakt@newfeature.pl">kontakt@newfeature.pl</a></p>
+                                </div>
+                                </div>
                             </div>
                         </div>
                     </div>

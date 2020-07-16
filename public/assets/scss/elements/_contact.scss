@@ -40,7 +40,7 @@
     border: 1px solid #ebebeb;
     padding: 40px;
     border-radius: 10px;
-    padding-top: 54px;
+    padding-top: 75px;
     background: #fff;
     padding-bottom: 50px;
     .icon {
@@ -120,6 +120,18 @@ textarea {
     border-color: $theme-color ;
 }
 
+@media(min-width: 1200px) {
+    #contact-icons {
+        padding-top: 150px !important;
+    }
+}
+
+@media(max-width: 1999px) and (min-width: 991px) {
+    #contact-icons {
+        padding-top: 140px;
+    }
+    
+}
 
 
 

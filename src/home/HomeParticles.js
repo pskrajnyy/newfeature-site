@@ -19,9 +19,9 @@ const SlideList = [
     {
         textPosition: 'text-center',
         category: '',
-        title: 'Agencja kreatywna',
-        description: 'There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration.',
-        buttonText: 'Kontakt',
+        title: 'Software House New Feature ',
+        description: 'Przedstaw nam swój problem, a my znajdziemy rozwiązanie',
+        buttonText: 'Napisz do nas',
         buttonLink: '#contact'
     }
 ]
@@ -30,32 +30,42 @@ const list = [
     {
         image: 'image-1',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 1'
     },
     {
         image: 'image-2',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 2'
     },
     {
         image: 'image-3',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 3'
     },
     {
         image: 'image-4',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 4'
     },
     {
         image: 'image-3',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 5'
     },
     {
         image: 'image-4',
         category: 'Development',
-        title: 'Getting tickets to the big show'
+        title: 'Project 6'
+    },
+    {
+        image: 'image-5',
+        category: 'Development',
+        title: 'Project 7'
+    },
+    {
+        image: 'image-6',
+        category: 'Development',
+        title: 'Project 8'
     }
 ]
 
@@ -119,7 +129,7 @@ class HomeParticles extends Component{
                             <nav className="mainmenunav d-lg-block">
                                 <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team','pricing', 'contact']} currentClassName="is-current" offset={-200}>
                                     <li><a href="#home">Home</a></li>
-                                    <li><a href="#service">Usługi</a></li>
+                                    <li><a href="#service">Oferta</a></li>
                                     <li><a href="#about">O nas</a></li>
                                     <li><a href="#portfolio">Portfolio</a></li>
                                     <li><a href="#team">Zespół</a></li>
@@ -190,10 +200,11 @@ class HomeParticles extends Component{
                 <div className="service-area creative-service-wrapper ptb--120 bg_color--1" id="service">
                     <div className="container">
                         <div className="row">
-                            <div className="col-lg-6 col-12">
+                            <div className="col-lg-7 col-12">
                                 <div className="section-title text-left mb--30">
-                                    <h2>Nasze usługi</h2>
-                                    <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
+                                    <h2>Nasza oferta</h2>
+                                    <p>Oferujemy szeroki wachlarz usług.</p>
+                                    <p>Nie widzisz interesującej Cię usługi? Odezwij się do nas, coś wymyślimy.</p>
                                 </div>
                             </div>
                         </div>
@@ -220,13 +231,16 @@ class HomeParticles extends Component{
                                     <div className="about-inner inner">
                                         <div className="section-title">
                                             <h2 className="title">O nas</h2>
-                                            <p className="description">There are many variations of passages of Lorem Ipsum available, but the majority have suffered <a href="#alteration">alteration</a> in some form, by injected humour, or randomised words which dont look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
+                                            <p className="description"><b>New Feature</b> to software house który tworzą ludzie z pasją. Posiadamy rynkowe doświadczenie zdobyte przy wykonywaniu projektów z zakresu web developmentu, grafiki komputerowej czy marketingu on-line.Napisz do nas, jeżeli potrzebujesz kreatywnych ludzi, którzy pomogą w realizacji Twojego pomysłu na stronę internetową, aplikację czy różnego rodzaju grafiki.</p>
                                         </div>
                                         <div className="row mt--30">
                                             <div className="col-lg-12 col-md-12 col-sm-12 col-12">
                                                 <div className="about-us-list">
-                                                    <h3 className="title">Jaki jest nasz cel?</h3>
-                                                    <p>There are many vtions of passages of Lorem Ipsum available, but the majority have suffered.</p>
+                                                    <h3 className="title">Nasze priorytety</h3>
+                                                    <p><b>Elastyczność i otwartość na Twoje potrzeby</b></p>
+                                                    <p><b>Obsługa, która sprawi, że zostaniesz z nami na długo</b></p>
+                                                    <p><b>Zaangażowanie i ciągły rozwój oraz doskonalenie naszych umiejętności</b></p>
+                                                    <p><b>Prosty, przejrzysty i udokumentowany kod</b></p>
                                                 </div>
                                             </div>
                                         </div>
@@ -243,10 +257,10 @@ class HomeParticles extends Component{
                     <div className="rn-slick-dot">
                         <div className="container">
                             <div className="row">
-                                <div className="col-lg-6">
+                                <div className="col-lg-8">
                                     <div className="section-title service-style--3 text-left mb--15 mb_sm--0">
-                                        <h2 className="title">Nasze portfolio</h2>
-                                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
+                                        <h2 className="title">Nasze realizacje</h2>                                            
+                                        <p>Projekty zawsze są dla nas nowym wyzwaniem. W naszym portfolio znajdują się projekty różnego rodzaju grafik, kompleksowego outsourcingu całości developmentu, a także zlecenia dotyczące stron wizytówek, sklepów internetowych czy aktualizowanych serwisów www. </p>
                                     </div>
                                 </div>
                             </div>
@@ -265,7 +279,7 @@ class HomeParticles extends Component{
                                                             <p>{value.category}</p>
                                                             <h4><a href="/portfolio-details">{value.title}</a></h4>
                                                             <div className="portfolio-button">
-                                                                <a className="rn-btn" href="/portfolio-details">Case Study</a>
+                                                                <a className="rn-btn" href="/portfolio-details">Poznaj szczegóły</a>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -318,7 +332,7 @@ class HomeParticles extends Component{
                 {/* End Team Area  */}
 
                 {/* Start Testimonial Area */}
-                <div className="rn-testimonial-area bg_color--5 ptb--120" id="pricing">
+                <div className="rn-testimonial-area bg_color--5 pb--120" id="pricing">
                     <div className="container">
                         <PricingTable />
                     </div>
@@ -326,7 +340,7 @@ class HomeParticles extends Component{
                 {/* End Testimonial Area */}
 
                 {/* Start Contact Us */}
-                <div className="rn-contact-us ptb--120 bg_color--5" id="contact">
+                <div className="rn-contact-us pb--120 bg_color--5" id="contact">
                     <Contact />
                 </div>
                 {/* End Contact Us */}

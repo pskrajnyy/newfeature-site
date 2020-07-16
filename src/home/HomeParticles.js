@@ -220,13 +220,16 @@ class HomeParticles extends Component{
                                     <div className="about-inner inner">
                                         <div className="section-title">
                                             <h2 className="title">O nas</h2>
-                                            <p className="description">There are many variations of passages of Lorem Ipsum available, but the majority have suffered <a href="#alteration">alteration</a> in some form, by injected humour, or randomised words which dont look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
+                                            <p className="description"><b>New Feature</b> to software house który tworzą ludzie z pasją. Posiadamy rynkowe doświadczenie zdobyte przy wykonywaniu projektów z zakresu web developmentu, grafiki komputerowej czy marketingu on-line.Napisz do nas, jeżeli potrzebujesz kreatywnych ludzi, którzy pomogą w realizacji Twojego pomysłu na stronę internetową, aplikację czy różnego rodzaju grafiki.</p>
                                         </div>
                                         <div className="row mt--30">
                                             <div className="col-lg-12 col-md-12 col-sm-12 col-12">
                                                 <div className="about-us-list">
-                                                    <h3 className="title">Jaki jest nasz cel?</h3>
-                                                    <p>There are many vtions of passages of Lorem Ipsum available, but the majority have suffered.</p>
+                                                    <h3 className="title">Nasze priorytety</h3>
+                                                    <p><b>Elastyczność i otwartość na Twoje potrzeby</b></p>
+                                                    <p><b>Obsługa, która sprawi, że zostaniesz z nami na długo</b></p>
+                                                    <p><b>Zaangażowanie i ciągły rozwój oraz doskonalenie naszych umiejętności</b></p>
+                                                    <p><b>Prosty, przejrzysty i udokumentowany kod</b></p>
                                                 </div>
                                             </div>
                                         </div>

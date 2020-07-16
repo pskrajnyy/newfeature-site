@@ -17,15 +17,15 @@ const ServiceList = [
         title: 'Dedykowane aplikacje www',
         description: 'Stworzymy specjalnie dla Ciebie dedykowaną aplikację, dostosowaną do Toich potrzeb.'
     },
-    { 
-        icon: <FiPenTool />,
-        title: 'Projekty graficzne',
-        description: 'Projektujemy logo, wizytówki, ulotki i wiele wiele więcej. Podejmiemy się każdego projektu.'
-    },
     {
         icon: <FiSmartphone />,
         title: 'Aplikacje mobilne',
         description: 'Razem z nami możesz zaprojektować i wdrożyć w życie aplikację mobilną dla Twoich klientów.'
+    },
+    { 
+        icon: <FiPenTool />,
+        title: 'Projekty graficzne',
+        description: 'Projektujemy logo, wizytówki, ulotki i wiele wiele więcej. Podejmiemy się każdego projektu.'
     },
     { 
         icon: <FiPrinter />,

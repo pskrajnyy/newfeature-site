@@ -56,6 +56,16 @@ const list = [
         image: 'image-4',
         category: 'Development',
         title: 'Project 6'
+    },
+    {
+        image: 'image-5',
+        category: 'Development',
+        title: 'Project 7'
+    },
+    {
+        image: 'image-6',
+        category: 'Development',
+        title: 'Project 8'
     }
 ]
 

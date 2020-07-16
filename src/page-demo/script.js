@@ -61,7 +61,7 @@ export const portfolioSlick2 = {
 
 export const slickDot = {
     infinite: true,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     dots: true,
     arrows: false,

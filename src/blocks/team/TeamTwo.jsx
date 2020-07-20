@@ -1,10 +1,63 @@
 import React from 'react'
 import data from "./data";
+import { FaFacebookF , FaLinkedinIn , FaTwitter, FaGithub, FaPage4, FaWeebly, FaDribbble, FaChrome } from "react-icons/fa";
 const TeamTwo = (props) => {
+    let TeamContent = [
+        {
+            images: '01',
+            title: 'Przemysław Skrajny',
+            designation: 'Full-stack Developer',
+            socialNetwork: [
+                {
+                    icon: <FaFacebookF />,
+                    url: '#'
+                },
+                {
+                    icon: <FaLinkedinIn />,
+                    url: '#'
+                },
+                {
+                    icon: <FaGithub />,
+                    url: '#'
+                },
+                {
+                    icon: <FaChrome />,
+                    url: '#'
+                },
+            ]
+        },
+        {
+            images: '02',
+            title: 'Damian Dembicki',
+            designation: 'Front-end Engineer & UX Designer',
+            socialNetwork: [
+                {
+                    icon: <FaFacebookF />,
+                    url: '#'
+                },
+                {
+                    icon: <FaLinkedinIn />,
+                    url: '#'
+                },
+                {
+                    icon: <FaGithub />,
+                    url: '#'
+                },
+                {
+                    icon: <FaDribbble />,
+                    url: '#'
+                },
+                {
+                    icon: <FaChrome />,
+                    url: '#'
+                },
+            ]
+        },
+    ];
     const itemSlice = data.slice(0 , props.item)
     return (
         <div className="row">
-            {itemSlice.map((value , i ) => (
+            {TeamContent.map((value , i ) => (
                 <div className={`${props.column}`} key={i}>
                     <div className={`team-static ${props.teamStyle}`}>
                         <div className="thumbnail">

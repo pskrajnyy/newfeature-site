@@ -4,8 +4,8 @@ import { FaFacebookF , FaLinkedinIn , FaTwitter } from "react-icons/fa";
 let TeamContent = [
     {
         images: '01',
-        title: 'Jone Due',
-        designation: 'Sr. Web Developer',
+        title: 'Przemysław Skrajny',
+        designation: 'Full-stack Developer',
         socialNetwork: [
             {
                 icon: <FaFacebookF />,
@@ -23,8 +23,8 @@ let TeamContent = [
     },
     {
         images: '02',
-        title: 'Fatima Asrafi',
-        designation: 'Front-end Engineer',
+        title: 'Damian Dembicki',
+        designation: 'Front-end Engineer & UX Designer',
         socialNetwork: [
             {
                 icon: <FaFacebookF />,
@@ -36,78 +36,6 @@ let TeamContent = [
             },
         ]
     },
-    {
-        images: '03',
-        title: 'Al-Amin Bali',
-        designation: 'Sr. Graphic Designer',
-        socialNetwork: [
-            {
-                icon: <FaFacebookF />,
-                url: '#'
-            },
-            {
-                icon: <FaLinkedinIn />,
-                url: '#'
-            },
-            {
-                icon: <FaTwitter />,
-                url: '#'
-            },
-        ]
-    },
-    {
-        images: '06',
-        title: 'Jone Due',
-        designation: 'Sr. Web Developer',
-        socialNetwork: [
-            {
-                icon: <FaFacebookF />,
-                url: '#'
-            },
-            {
-                icon: <FaLinkedinIn />,
-                url: '#'
-            },
-            {
-                icon: <FaTwitter />,
-                url: '#'
-            },
-        ]
-    },
-    {
-        images: '05',
-        title: 'Fatima Asrafi',
-        designation: 'Front-end Engineer',
-        socialNetwork: [
-            {
-                icon: <FaFacebookF />,
-                url: '#'
-            },
-            {
-                icon: <FaLinkedinIn />,
-                url: '#'
-            },
-        ]
-    },
-    {
-        images: '12',
-        title: 'Al-Amin Bali',
-        designation: 'Sr. Graphic Designer',
-        socialNetwork: [
-            {
-                icon: <FaFacebookF />,
-                url: '#'
-            },
-            {
-                icon: <FaLinkedinIn />,
-                url: '#'
-            },
-            {
-                icon: <FaTwitter />,
-                url: '#'
-            },
-        ]
-    }
 ];
 
 

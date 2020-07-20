@@ -60,11 +60,11 @@ export const portfolioSlick2 = {
 };
 
 export const slickDot = {
-    infinite: true,
-    slidesToShow: 4,
+    infinite: false,
+    slidesToShow: 3,
     slidesToScroll: 1,
     dots: true,
-    arrows: false,
+    arrows: true,
     responsive: [{
         breakpoint: 800,
         settings: {
@@ -98,7 +98,7 @@ export const slideSlick = {
     slidesToShow: 1,
     slidesToScroll: 1,
     dots: true,
-    arrows: true,
+    arrows: false,
     fade: true,
     easing: "fade",
     adaptiveHeight: true

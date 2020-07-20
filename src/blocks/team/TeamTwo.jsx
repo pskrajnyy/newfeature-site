@@ -1,6 +1,6 @@
 import React from 'react'
-import data from "./data";
-import { FaFacebookF , FaLinkedinIn , FaTwitter, FaGithub, FaPage4, FaWeebly, FaDribbble, FaChrome } from "react-icons/fa";
+// import data from "./data";
+import { FaFacebookF , FaLinkedinIn , FaGithub, FaDribbble, FaChrome } from "react-icons/fa";
 const TeamTwo = (props) => {
     let TeamContent = [
         {
@@ -54,7 +54,7 @@ const TeamTwo = (props) => {
             ]
         },
     ];
-    const itemSlice = data.slice(0 , props.item)
+    // const itemSlice = data.slice(0 , props.item)
     return (
         <div className="row">
             {TeamContent.map((value , i ) => (

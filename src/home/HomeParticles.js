@@ -7,7 +7,7 @@ import Particles from 'react-particles-js';
 import { FiChevronUp , FiX , FiMenu } from "react-icons/fi";
 import ServiceList from "../elements/service/ServiceList";
 import CounterOne from "../elements/counters/CounterOne";
-import PricingTable from '../blocks/PricingTable';
+// import PricingTable from '../blocks/PricingTable';
 // import TeamTwo from "../elements/Team";
 import TeamTwo from '../blocks/team/TeamTwo';
 // import BlogContent from "../elements/blog/BlogContent";

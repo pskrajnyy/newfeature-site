@@ -41,7 +41,7 @@
     padding: 40px;
     border-radius: 10px;
     padding-top: 75px;
-    background: #fff;
+    background: transparent;
     padding-bottom: 50px;
     .icon {
         border: 1px solid #ebebeb;
@@ -68,7 +68,7 @@
         p {
             font-size: 18px;
             margin-bottom: 0;
-            color: rgba(29, 29, 36, 0.75);
+            color: #fff;
             @media #{$lg-layout} {
                 font-size: 16px;
             }
@@ -93,7 +93,7 @@
                 }
             }
             a {
-                color: rgba(29, 29, 36, 0.75);
+                color: #fff;
                 @extend %transition;
                 &:hover {
                     color: $theme-color;

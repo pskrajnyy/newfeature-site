@@ -112,6 +112,7 @@
                 &.title {
                     margin-bottom: 19px;
                     font-weight: 500;
+                    color: #fff;
                     @extend %transition;
                     @media #{$laptop-device} {
                         font-size: 19px;
@@ -135,7 +136,7 @@
             }
             p {
                 @extend %transition;
-                color: rgba(29,29,36,0.75);
+                color: #D5A5AC;
                 @media #{$large-mobile} {
                     color: #ffffff;
                 }
@@ -292,22 +293,24 @@
 
 /* Creative Agency Service  */
 .creative-service-wrapper {
+    background-color: #101010;
     .row {
-        &.creative-service {
-            a{
-                display: flex;
-                height: 100%;
-            }
-            .service {
+        &.creative-service {            
+            .row {            
+                a{
+                    display: flex;
+                    height: 100%;
+                }
+                .service {
 
-                &.service__style--2 {
-                    margin-top: 30px;
-                    background: #f6f6f6;
+                    &.service__style--2 {
+                        margin-top: 30px;
+                        background: #101010;
+                    }
                 }
             }
         }
     }
-    
 }
 
 

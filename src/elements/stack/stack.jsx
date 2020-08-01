@@ -66,7 +66,7 @@ class Stack extends Component{
                     <li>
                         <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Java">
                             <a href="https://www.java.com/pl/" target="_blank" rel="noopener noreferrer">
-                                <img src="/assets/images/stack/stack-06.png" a lt="Logo Images"/>
+                                <img src="/assets/images/stack/stack-06.png" alt="Logo Images"/>
                             </a>
                         </CustomTooltip>
                     </li>  

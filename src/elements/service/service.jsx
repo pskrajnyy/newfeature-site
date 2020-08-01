@@ -5,32 +5,36 @@ const ServiceList = [
     {
         icon: <FiMonitor />,
         title: 'Strony Internetowe',
-        description: 'Tworzymy i projektujemy skuteczne, nowoczesne i responsywne strony internetowe.'
+        description: 'Stworzymy silną markę Twojej firmy dzięki profesjonalnej, nowoczesnej i dostosowanej do odbiorcy stronie www.'
     },
     {
         icon: <FiShoppingBag />,
         title: 'Sklepy Internetowe',
-        description: 'Tworzymy przynoszące dochód sklepy internetowe oraz systemy e-commerce.'
+        description: 'Pomożemy zwiększyć sprzedaż Twojej firmy dzięki autorskiemu, intuicyjnemu i atrakcyjnemu graficznie e-sklepowi.'
     },
     {
         icon: <FiCode />,
         title: 'Dedykowane aplikacje www',
-        description: 'Stworzymy specjalnie dla Ciebie dedykowaną aplikację, dostosowaną do Twoich potrzeb.'
+        description: 'Stworzymy specjalnie dla Ciebie dedykowaną aplikację, dostosowaną do Twoich potrzeb.',
+        link: 'webApp'
     },
     {
         icon: <FiSmartphone />,
         title: 'Aplikacje mobilne',
-        description: 'Razem z nami możesz zaprojektować i wdrożyć w życie aplikację mobilną dla Twoich klientów.'
+        description: 'Razem z nami możesz zaprojektować i wdrożyć w życie aplikację mobilną dla Twoich klientów.',
+        link: 'mobilApp'
     },
     { 
         icon: <FiPenTool />,
         title: 'Projekty graficzne',
-        description: 'Projektujemy logo, wizytówki, ulotki i wiele wiele więcej. Podejmiemy się każdego projektu.'
+        description: 'Projektujemy logo, wizytówki, ulotki i wiele wiele więcej. Podejmiemy się każdego projektu.',
+        link: 'graphics'
     },
     { 
         icon: <FiPrinter />,
         title: 'Drukarnia',
-        description: 'Wydrukujemy dla Ciebie każdego rodzaju materiały poligraficzne. Wydrukujemy na wszystkim.'
+        description: 'Wydrukujemy dla Ciebie każdego rodzaju materiały poligraficzne. Wydrukujemy na wszystkim.',
+        link: 'printer'
     }
 ]
 
@@ -53,17 +57,15 @@ class Service extends Component{
                         <div className="row service-one-wrapper">
                             {ServiceList.map( (val , i) => (
                                 <div className="col-lg-4 col-md-6 col-sm-6 col-12" key={i}>
-                                    <a href="/service-details">
-                                        <div className="service service__style--2">
-                                            <div className="icon">
-                                                {val.icon}
-                                            </div>
-                                            <div className="content">
-                                                <h3 className="title">{val.title}</h3>
-                                                <p>{val.description}</p>
-                                            </div>
+                                    <div className="service service__style--2">
+                                        <div className="icon">
+                                            {val.icon}
                                         </div>
-                                    </a>
+                                        <div className="content">
+                                            <h3 className="title">{val.title}</h3>
+                                            <p>{val.description}</p>
+                                        </div>
+                                    </div>                                    
                                 </div>
                             ))}
                         </div>

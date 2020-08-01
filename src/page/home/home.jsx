@@ -8,6 +8,7 @@ import Service from '../../elements/service/service';
 import Portfolio from '../../components/portfolio/portfolio';
 import Team from '../../elements/team/team';
 import Contact from '../../elements/contact/contact';
+import Stack from '../../elements/stack/stack';
 import Footer from '../../components/footer/footer';
 
 const SlideList = [
@@ -74,9 +75,10 @@ class Home extends Component{
                         </div>
                         <div className="header-right">
                             <nav className="mainmenunav d-lg-block">
-                                <Scrollspy className="mainmenu" items={['home','service', 'about', 'portfolio','team', 'contact']} currentClassName="is-current" offset={-200}>
+                                <Scrollspy className="mainmenu" items={['home','service', 'stack', 'about', 'portfolio','team', 'contact']} currentClassName="is-current" offset={-200}>
                                     <li><a href="#home">Home</a></li>
                                     <li><a href="#service">Oferta</a></li>
+                                    <li><a href="#stack">Narzędzia</a></li>
                                     <li><a href="#about">O nas</a></li>
                                     <li><a href="#portfolio">Portfolio</a></li>
                                     <li><a href="#team">Zespół</a></li>
@@ -151,6 +153,16 @@ class Home extends Component{
                     </div>
                 </div>                
                 {/* End Service Area  */}
+
+                {/* Start Brand Area */}
+                <div className="rn-brand-area brand-separation bg_color--5 ptb--120" id="stack">                    
+                    <div className="row">
+                        <div className="col-lg-12">
+                            <Stack />
+                        </div>
+                    </div>
+                </div>
+                {/* End Brand Area */}
 
                 {/* Start About Area */}
                 <div className='active-dark'>

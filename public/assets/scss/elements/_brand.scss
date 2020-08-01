@@ -72,8 +72,8 @@ ul{
             margin: 0 -15px;
         }
         li {
-            padding: 25px;
-            flex-basis: 20%;
+            padding: 20px;
+            flex-basis: auto;
             text-align: center;
             @media #{$sm-layout} {
                 flex-basis: 33.33%;
@@ -131,9 +131,6 @@ ul{
 
 .brand-separation {
     position: relative;
-    padding-bottom: 217px;
-    margin-bottom: -117px;
-    padding-top: 60px;
     background: #fff;
     
     @media #{$sm-layout} {

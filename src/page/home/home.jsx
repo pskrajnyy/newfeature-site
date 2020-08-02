@@ -227,7 +227,7 @@ class Home extends Component{
                                 </div>
                             </div>
                             <div className="row teamImages">
-                                <Team column="col-lg-6 col-md-6 col-sm-6 col-12" teamStyle="ourTeam"/>
+                                <Team teamStyle="ourTeam"/>
                             </div>
                         </div>
                     </div>

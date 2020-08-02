@@ -25,34 +25,7 @@ const Team = (props) => {
                     url: 'https://przemyslawskrajny.pl'
                 },
             ]
-        },
-        {
-            images: 'damian',
-            title: 'Damian Dembicki',
-            designation: 'Front-end Engineer & UX Designer',
-            socialNetwork: [
-                {
-                    icon: <FaFacebookF />,
-                    url: '#'
-                },
-                {
-                    icon: <FaLinkedinIn />,
-                    url: '#'
-                },
-                {
-                    icon: <FaGithub />,
-                    url: '#'
-                },
-                {
-                    icon: <FaDribbble />,
-                    url: '#'
-                },
-                {
-                    icon: <FaChrome />,
-                    url: '#'
-                },
-            ]
-        },
+        }
     ];
     // const itemSlice = data.slice(0 , props.item)
     return (

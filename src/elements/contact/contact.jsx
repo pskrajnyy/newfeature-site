@@ -100,7 +100,6 @@ class Contact extends Component{
                                     <div className="inner">
                                         <h4 className="title">Zadzwoń:</h4>
                                         <p><a href="tel:660247705">Przemek: 660-247-705</a></p>
-                                        <p><a href="tel:792321813">Damian: 792-321-813</a></p>
                                     </div>
                                 </div>
                             </div>

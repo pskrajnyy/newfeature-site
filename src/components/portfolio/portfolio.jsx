@@ -43,16 +43,16 @@ export const portfolioSlick = {
 
 const PortfolioList = [
     {
-        image: 'przemekSite',
+        image: 'image-1',
         category: 'Strona wizytówka',
         title: 'Przemysław Skrajny',
         link: 'https://przemyslawskrajny.pl'
     },
     {
-        image: 'przemekSite',
+        image: 'image-2',
         category: 'Strona wizytówka',
-        title: 'Przemysław Skrajny',
-        link: 'https://przemyslawskrajny.pl'
+        title: 'New Feature - Software House',
+        link: 'http://newfeature.pl'
     },
     {
         image: 'przemekSite',

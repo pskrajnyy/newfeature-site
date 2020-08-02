@@ -1,5 +1,5 @@
 import React from 'react'
-import { FaFacebookF , FaLinkedinIn , FaGithub, FaDribbble, FaChrome } from "react-icons/fa";
+import { FaFacebookF , FaLinkedinIn , FaGithub, FaChrome } from "react-icons/fa";
 
 const Team = (props) => {
     let TeamContent = [

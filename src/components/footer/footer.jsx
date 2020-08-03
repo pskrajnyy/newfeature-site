@@ -16,7 +16,7 @@ const Footer = () => {
                             <div className="inner">
                                 <div className="logo text-center text-sm-left mb_sm--20">
                                     <a href="/">
-                                    <img src="/assets/images/logo/logo.png" alt="Logo images"/>
+                                    <img style={{width: '40%'}} src="/assets/images/logo/logo.png" alt="Logo images"/>
                                     </a>
                                 </div>
                             </div>

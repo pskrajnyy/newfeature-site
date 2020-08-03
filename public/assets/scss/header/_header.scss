@@ -90,6 +90,7 @@
         .logo {
             a {
                 img {
+                    width: 50%;
                     @media #{$sm-layout} {
                         width: 120px;
                     }

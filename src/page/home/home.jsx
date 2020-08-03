@@ -6,7 +6,6 @@ import { FiChevronUp , FiX , FiMenu } from "react-icons/fi";
 import Helmet from '../../components/helmet/helmet';
 import Service from '../../elements/service/service';
 import Portfolio from '../../components/portfolio/portfolio';
-import Team from '../../elements/team/team';
 import Contact from '../../elements/contact/contact';
 import Stack from '../../elements/stack/stack';
 import Footer from '../../components/footer/footer';
@@ -75,13 +74,13 @@ class Home extends Component{
                         </div>
                         <div className="header-right">
                             <nav className="mainmenunav d-lg-block">
-                                <Scrollspy className="mainmenu" items={['home','service', 'stack', 'about', 'portfolio','team', 'contact']} currentClassName="is-current" offset={-200}>
+                                <Scrollspy className="mainmenu" items={['home','service', 'stack', 'about', 'portfolio', 'contact']} currentClassName="is-current" offset={-200}>
                                     <li><a href="#home">Home</a></li>
                                     <li><a href="#service">Oferta</a></li>
                                     <li><a href="#stack">Narzędzia</a></li>
                                     <li><a href="#about">O nas</a></li>
                                     <li><a href="#portfolio">Portfolio</a></li>
-                                    <li><a href="#team">Zespół</a></li>
+                                    {/* <li><a href="#team">Zespół</a></li> */}
                                     <li><a href="#contact">Kontakt</a></li>
                                 </Scrollspy>
                             </nav>
@@ -179,16 +178,16 @@ class Home extends Component{
                                         <div className="about-inner inner">
                                             <div className="section-title">
                                                 <h2 className="title">O nas</h2>
-                                                <p className="description"><b>New Feature</b> to software house który tworzą ludzie z pasją. Posiadamy rynkowe doświadczenie zdobyte przy wykonywaniu projektów z zakresu web developmentu, grafiki komputerowej czy marketingu on-line.Napisz do nas, jeżeli potrzebujesz kreatywnych ludzi, którzy pomogą w realizacji Twojego pomysłu na stronę internetową, aplikację czy różnego rodzaju grafiki.</p>
+                                                <p className="description"><b>New Feature</b> tworzą młodzi ludzie, którzy kochają to, co robią, dlatego wiemy, że najlepsze projekty rodzą się z pasji. Dbamy o to, aby wszystkie nasze realizacje były maksymalnie nowoczesne i funkcjonalne, a obserwowanie jak wzrasta Twój biznes, sprawia nam ogromną satysfakcję. Naszą ambicją jest złożenie w Twoje ręce projektów, z których możemy być dumni.</p>
                                             </div>
                                             <div className="row mt--30">
                                                 <div className="col-lg-12 col-md-12 col-sm-12 col-12">
                                                     <div className="about-us-list">
-                                                        <h3 className="title">Nasze priorytety</h3>
-                                                        <p><b>Elastyczność i otwartość na Twoje potrzeby</b></p>
+                                                        <h3 className="title">Nasze zasady</h3>
+                                                        <p><b>Kod musi być prosty, przejrzysty, udokumentowany</b></p>
                                                         <p><b>Obsługa, która sprawi, że zostaniesz z nami na długo</b></p>
-                                                        <p><b>Zaangażowanie i ciągły rozwój oraz doskonalenie naszych umiejętności</b></p>
-                                                        <p><b>Prosty, przejrzysty i udokumentowany kod</b></p>
+                                                        <p><b>Doskonała komunikacja na każdym etapie procesu realizacji</b></p>
+                                                        <p><b>Rozumiemy oczekiwania Klienta i dowozimy satysfakcję</b></p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -212,7 +211,7 @@ class Home extends Component{
                 {/* End Portfolio Area */}
 
                 {/* Start Team Area  */}
-                <div className='active-dark'>
+                {/* <div className='active-dark'>
                     <div className="rn-team-area ptb--120 bg_color--1" id="team">
                         <div className="container">
                             <div className="row">
@@ -231,7 +230,7 @@ class Home extends Component{
                             </div>
                         </div>
                     </div>
-                </div>                
+                </div>                 */}
                 {/* End Team Area  */}
 
                 {/* Start Contact Us */}

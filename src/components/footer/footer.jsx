@@ -1,10 +1,10 @@
 import React from 'react';
-import {FaFacebookF , FaLinkedinIn} from "react-icons/fa";
+// import {FaFacebookF , FaLinkedinIn} from "react-icons/fa";
 
-const SocialShare = [
-    {Social: <FaFacebookF /> , link: 'https://www.facebook.com/'},
-    {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/'},
-]
+// const SocialShare = [
+//     {Social: <FaFacebookF /> , link: 'https://www.facebook.com/'},
+//     {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/'},
+// ]
 
 const Footer = () => {
     return (
@@ -21,7 +21,7 @@ const Footer = () => {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6 col-sm-6 col-12">
+                        {/* <div className="col-lg-4 col-md-6 col-sm-6 col-12">
                             <div className="inner text-center">
                                 <ul className="social-share rn-lg-size d-flex justify-content-center liststyle">
                                     {SocialShare.map((val , i) => (
@@ -29,7 +29,7 @@ const Footer = () => {
                                     ))}
                                 </ul>
                             </div>
-                        </div>
+                        </div> */}
                         <div className="col-lg-4 col-md-12 col-sm-12 col-12">
                             <div className="inner text-lg-right text-center mt_md--20 mt_sm--20">
                                 <div className="text">
@@ -40,8 +40,7 @@ const Footer = () => {
                     </div>
                 </div>
             </div>
-        </div>
-        
+        </div>   
     )
 }
 export default Footer;

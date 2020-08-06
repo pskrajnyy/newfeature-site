@@ -333,7 +333,7 @@
             ul {
                 &.mainmenu {
                     @media #{$md-layout} {
-                        width: 60vw;
+                        width: 50vw;
                         height: 100vh;
                         position: fixed;
                         top: 0;
@@ -348,7 +348,7 @@
                         overflow-y: auto;
                     }
                     @media #{$sm-layout} {
-                        width: 60vw;
+                        width: 50vw;
                         height: 100vh;
                         position: fixed;
                         top: 0;
@@ -540,7 +540,7 @@
                             right: 0;
                         }
                         @media #{$large-mobile} {
-                            width: 86vw;
+                            width: 50vw;
                             padding: 54px 20px;
                         }
                     }

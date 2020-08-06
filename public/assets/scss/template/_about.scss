@@ -156,6 +156,12 @@
            
         }
     }
+
+    @media(max-width: 992px) {
+        .thumbnail {
+            display: none;
+        }
+    }
 }
 
 .about-position-top {

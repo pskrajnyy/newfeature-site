@@ -55,22 +55,28 @@ const PortfolioList = [
         link: 'http://newfeature.pl'
     },
     {
-        image: 'przemekSite',
+        image: 'image-3',
         category: 'Strona wizytówka',
-        title: 'Przemysław Skrajny',
-        link: 'https://przemyslawskrajny.pl'
+        title: 'Admin panel',
+        link: 'https://pskrajnyy.gitlab.io/just-do-it-project/'
     },
     {
-        image: 'przemekSite',
+        image: 'image-4',
         category: 'Strona wizytówka',
-        title: 'Przemysław Skrajny',
-        link: 'https://przemyslawskrajny.pl'
+        title: 'Bazar Shop',
+        link: 'https://affectionate-chandrasekhar-e4e135.netlify.app/#'
     },
     {
-        image: 'przemekSite',
+        image: 'image-5',
         category: 'Strona wizytówka',
-        title: 'Przemysław Skrajny',
-        link: 'https://przemyslawskrajny.pl'
+        title: 'Harbinger Shop',
+        link: 'https://pskrajnyy.gitlab.io/example_page_bootstrap/'
+    },
+    {
+        image: 'image-6',
+        category: 'Strona wizytówka',
+        title: 'Travel Agency',
+        link: 'https://travel-react.herokuapp.com/trips'
     }
 ]
 
@@ -102,7 +108,7 @@ class Portfolio extends Component{
                                     <div className="content">
                                         <div className="inner">
                                             <p>{value.category}</p>
-                                            <h4><a href="/portfolio-details">{value.title}</a></h4>
+                                            <h4>{value.title}</h4>
                                             <div className="portfolio-button">
                                                 <a className="rn-btn" href={value.link}>Zobacz</a>
                                             </div>

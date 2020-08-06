@@ -65,7 +65,7 @@ class Home extends Component{
                 {/* Start Header Area   */}
                 <header className="header-area formobile-menu header--fixed default-color">
                     <div className="header-wrapper" id="header-wrapper">
-                        <div className="header-left">
+                        <div className="header-left" style={{width:'45%'}}>
                             <div className="logo">
                                 <a href="/">
                                     <img className="logo-1" src="/assets/images/logo/logo.png" alt="Logo Images"/>
@@ -75,13 +75,13 @@ class Home extends Component{
                         <div className="header-right">
                             <nav className="mainmenunav d-lg-block">
                                 <Scrollspy className="mainmenu" items={['home','service', 'stack', 'about', 'portfolio', 'contact']} currentClassName="is-current" offset={-200}>
-                                    <li><a href="#home">Home</a></li>
-                                    <li><a href="#service">Oferta</a></li>
-                                    <li><a href="#stack">Narzędzia</a></li>
-                                    <li><a href="#about">O nas</a></li>
-                                    <li><a href="#portfolio">Portfolio</a></li>
-                                    {/* <li><a href="#team">Zespół</a></li> */}
-                                    <li><a href="#contact">Kontakt</a></li>
+                                    <li><a href="#home" onClick={this.CLoseMenuTrigger}>Home</a></li>
+                                    <li><a href="#service" onClick={this.CLoseMenuTrigger}>Oferta</a></li>
+                                    <li><a href="#stack" onClick={this.CLoseMenuTrigger}>Narzędzia</a></li>
+                                    <li><a href="#about" onClick={this.CLoseMenuTrigger}>O nas</a></li>
+                                    <li><a href="#portfolio" onClick={this.CLoseMenuTrigger}>Portfolio</a></li>
+                                    {/* <li><a href="#team" onClick={this.CLoseMenuTrigger}>Zespół</a></li> */}
+                                    <li><a href="#contact" onClick={this.CLoseMenuTrigger}>Kontakt</a></li>
                                 </Scrollspy>
                             </nav>
                             {/* Start Humberger Menu  */}

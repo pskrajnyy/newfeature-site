@@ -188,7 +188,7 @@ Slider Default Style
             h1 {
                 &.title {
                     color: #ffffff;
-                    font-size: 100px;
+                    font-size: 120px;
                     font-weight: 900;
                     
                     @media #{$lg-layout} {
@@ -208,8 +208,8 @@ Slider Default Style
 
             p {
                 &.description {
-                    color: #c6c9d8;
-                    font-size: 24px;
+                    color: #fff;
+                    font-size: 28px;
                     line-height: 40px;
                     margin: 0;
                     padding: 0 16%;

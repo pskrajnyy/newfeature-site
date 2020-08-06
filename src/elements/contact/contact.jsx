@@ -1,5 +1,6 @@
 import React, { Component } from "react";
-import { FiHeadphones, FiMail } from "react-icons/fi";
+import { FiHeadphones, FiMail, FiCamera } from "react-icons/fi";
+import {FaMapMarkedAlt} from 'react-icons/fa';
 
 class Contact extends Component{
     constructor(props){
@@ -112,6 +113,21 @@ class Contact extends Component{
                                     <div className="inner">
                                     <h4 className="title">Napisz na e-mail:</h4>
                                     <p><a href="mailto:kontakt@newfeature.pl">kontakt@newfeature.pl</a></p>
+                                </div>
+                                </div>
+                            </div>
+
+                            <div className="col-lg-12">
+                                <div className="rn-address">
+                                    <div className="icon">
+                                        <FaMapMarkedAlt />
+                                    </div>
+                                    <div className="inner">
+                                    <h4 className="title">Dane:</h4>
+                                    <p>Przemysław Skrajny</p>
+                                    <p>Morska 220</p>
+                                    <p>81-006 Gdynia</p>
+                                    <p>NIP: 9581706142</p>
                                 </div>
                                 </div>
                             </div>

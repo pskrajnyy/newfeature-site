@@ -1,6 +1,7 @@
 import React, { Component } from "react";
-import { FiHeadphones, FiMail, FiCamera } from "react-icons/fi";
+import { FiHeadphones, FiMail } from "react-icons/fi";
 import {FaMapMarkedAlt} from 'react-icons/fa';
+import * as emailjs from 'emailjs-com';
 
 class Contact extends Component{
     constructor(props){
@@ -9,10 +10,55 @@ class Contact extends Component{
             rnName: '',
             rnEmail: '',
             rnSubject: '',
-            rnMessage: '',
+            rnPhone: '',
             rnMoney: '',
+            rnMessage: '',            
+            error: false,
         };
     }
+
+    formSubmit() {
+        if (this.state.rnName === '' || this.state.rnEmail === '' || this.state.rnSubject === '' || this.state.rnPhone === '' || this.state.rnMessage === '') {
+          this.setState({error: true});
+        } else {
+            this.setState({error: false});
+            const {rnName, rnEmail, rnSubject, rnPhone, rnMoney, rnMessage} = this.state;
+    
+            let templateParams = {
+                from_name: rnName,
+                from_email: rnEmail,
+                from_topic: rnSubject,
+                from_phone: rnPhone,
+                from_money: rnMoney,
+                to_name: 'newFeature',
+                message_html: rnMessage,
+            }
+            
+            emailjs.send(
+                'newFeature',
+                'newfeature',
+                templateParams,
+                'user_fXBSTEmjB4HVsjNa5ggFx'
+            )
+         
+            this.resetForm();
+        }
+        this.forceUpdate();
+    }
+
+    resetForm() {
+        this.setState({ rnName: '', rnEmail: '', rnSubject: '', rnPhone: '', rnMoney: '', rnMessage: ''})
+        document.getElementById('item06').value = '';
+    }
+
+    check(val) {
+        if (this.state.error && val === '') {
+            return false;
+        } else {
+            return true;
+        }
+    }
+
     render(){
         return(
             <div className="contact-form--1">
@@ -31,8 +77,9 @@ class Contact extends Component{
                                             name="name"
                                             id="item01"
                                             value={this.state.rnName}
-                                            onChange={(e)=>{this.setState({rnName: e.target.value});}}
+                                            onChange={e => this.setState({rnName: e.target.value})}
                                             placeholder="Imię i nazwisko*"
+                                            className={`${this.check(this.state.rnName) ? '' : 'errorInput'}`}
                                         />
                                     </label>
 
@@ -44,6 +91,7 @@ class Contact extends Component{
                                             value={this.state.rnEmail}
                                             onChange={(e)=>{this.setState({rnEmail: e.target.value});}}
                                             placeholder="Email*"
+                                            className={`${this.check(this.state.rnEmail) ? '' : 'errorInput'}`}
                                         />
                                     </label>
 
@@ -55,16 +103,19 @@ class Contact extends Component{
                                             value={this.state.rnSubject}
                                             onChange={(e)=>{this.setState({rnSubject: e.target.value});}}
                                             placeholder="Temat*"
+                                            className={`${this.check(this.state.rnSubject) ? '' : 'errorInput'}`}
                                         />
                                     </label>
                                     <label htmlFor="item04">
                                         <input
-                                            type="text"
+                                            type="number"
                                             name="phone"
                                             id="item04"
                                             value={this.state.rnPhone}
                                             onChange={(e)=>{this.setState({rnPhone: e.target.value});}}
+                                            keyboardType='numeric'
                                             placeholder="Numer telefonu*"
+                                            className={`${this.check(this.state.rnPhone) ? '' : 'errorInput'}`}
                                         />
                                     </label>
                                     <label htmlFor="item05">
@@ -85,9 +136,10 @@ class Contact extends Component{
                                             value={this.state.rnMessage}
                                             onChange={(e)=>{this.setState({rnMessage: e.target.value});}}
                                             placeholder="Wiadomość*"
+                                            className={`${this.check(this.state.rnMessage) ? '' : 'errorInput'}`}
                                         />
                                     </label>
-                                    <button className="rn-button-style--2 btn-solid" type="submit" value="submit" name="submit" id="mc-embedded-subscribe">Wyślij</button>
+                                    <button className="rn-button-style--2 btn-solid" type="button" onClick={() => this.formSubmit()} id="mc-embedded-subscribe">Wyślij</button>
                                 </form>
                             </div>
                         </div>

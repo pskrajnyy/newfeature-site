@@ -42,6 +42,13 @@ class Stack extends Component{
                             </CustomTooltip>
                         </li>
                         <li>
+                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Bootstrap">
+                                <a href="https://getbootstrap.com" target="_blank" rel="noopener noreferrer">
+                                    <img src="/assets/images/stack/stack-08.png" alt="Logo Images"/>
+                                </a>                            
+                            </CustomTooltip>
+                        </li> 
+                        <li>
                             <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="React.js">
                                 <a href="https://pl.reactjs.org" target="_blank" rel="noopener noreferrer">
                                     <img src="/assets/images/stack/stack-03.png" alt="Logo Images"/>
@@ -49,9 +56,23 @@ class Stack extends Component{
                             </CustomTooltip>
                         </li>  
                         <li>
+                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Redux">
+                                <a href="https://redux.js.org" target="_blank" rel="noopener noreferrer">
+                                    <img src="/assets/images/stack/stack-21.png" alt="Logo Images"/>
+                                </a>                            
+                            </CustomTooltip>
+                        </li>
+                        <li>
                             <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="AngularJS">
                                 <a href="https://angular.io" target="_blank" rel="noopener noreferrer">
                                     <img src="/assets/images/stack/stack-04.png" alt="Logo Images"/>
+                                </a>
+                            </CustomTooltip>
+                        </li>  
+                        <li>
+                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Java">
+                                <a href="https://www.java.com/pl/" target="_blank" rel="noopener noreferrer">
+                                    <img src="/assets/images/stack/stack-06.png" alt="Logo Images"/>
                                 </a>
                             </CustomTooltip>
                         </li> 
@@ -63,23 +84,9 @@ class Stack extends Component{
                             </CustomTooltip>
                         </li>  
                         <li>
-                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Java">
-                                <a href="https://www.java.com/pl/" target="_blank" rel="noopener noreferrer">
-                                    <img src="/assets/images/stack/stack-06.png" alt="Logo Images"/>
-                                </a>
-                            </CustomTooltip>
-                        </li>  
-                        <li>
                             <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="QraphQL">
                                 <a href="https://graphql.org" target="_blank" rel="noopener noreferrer">
                                     <img src="/assets/images/stack/stack-07.png" alt="Logo Images"/>
-                                </a>                            
-                            </CustomTooltip>
-                        </li> 
-                        <li>
-                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Bootstrap">
-                                <a href="https://getbootstrap.com" target="_blank" rel="noopener noreferrer">
-                                    <img src="/assets/images/stack/stack-08.png" alt="Logo Images"/>
                                 </a>                            
                             </CustomTooltip>
                         </li>    
@@ -159,7 +166,14 @@ class Stack extends Component{
                                     <img src="/assets/images/stack/stack-19.png" alt="Logo Images"/>
                                 </a>                            
                             </CustomTooltip>
-                        </li>              
+                        </li>     
+                        <li>
+                            <CustomTooltip TransitionComponent={Fade} TransitionProps={{ timeout: 600 }} title="Sass">
+                                <a href="https://sass-lang.com" target="_blank" rel="noopener noreferrer">
+                                    <img src="/assets/images/stack/stack-20.png" alt="Logo Images"/>
+                                </a>                            
+                            </CustomTooltip>
+                        </li>          
                     </ul>   
                 </div>                
             </React.Fragment>

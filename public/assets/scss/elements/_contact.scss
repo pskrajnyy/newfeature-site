@@ -115,6 +115,21 @@ textarea {
     @extend %transition;
 }
 
+.errorInput {
+    border: 2px solid red !important;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
 .blog-comment-form .inner .rnform-group input:focus ,
 .blog-comment-form .inner .rnform-group textarea:focus {
     border-color: $theme-color ;

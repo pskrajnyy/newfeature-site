@@ -58,7 +58,7 @@ class Service extends Component{
                         <div className="row service-one-wrapper">
                             {ServiceList.map( (val , i) => (
                                 <div className="col-xl-4 col-lg-6 col-12" key={i}>
-                                    <a href={val.link}>
+                                    {/* <a href={val.link}> */}
                                         <div className="service service__style--2">
                                             <div className="icon">
                                                 {val.icon}
@@ -68,7 +68,7 @@ class Service extends Component{
                                                 <p>{val.description}</p>
                                             </div>
                                         </div> 
-                                    </a>                                                                       
+                                    {/* </a>                                                                        */}
                                 </div>
                             ))}
                         </div>

@@ -108,7 +108,7 @@ class WebPagesDetails extends Component{
                                             </div>
                                             <div className="col-lg-6 col-12 order-1 order-lg-2">
                                                 <div className="thumb position-relative">
-                                                    <img className="w-100" src="/assets/images/service/webPagesService1.png" alt="Service Images"/>
+                                                    <img className="w-100" src="/assets/images/service/webPagesService2.png" alt="Service Images"/>
                                                 </div>
                                             </div>
                                         </div>

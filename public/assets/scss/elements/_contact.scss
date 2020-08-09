@@ -10,12 +10,12 @@
     textarea {
         display: block;
         width: 100%;
-        padding: 0 20px;
+        padding: 20px;
         border: 2px solid rgba(0, 0, 0, 0.1);
         border-radius: 5px;
         transition: all 0.3s ease;
         height: 50px;
-        line-height: 46px;
+        line-height: 20px;
         margin-bottom: 20px;
         outline: none;
         color: #1f1f25;
@@ -118,6 +118,14 @@ textarea {
 .errorInput {
     border: 2px solid red !important;
 }
+
+// #item06 {
+//     resize: none;
+// }
+
+.scroll::-webkit-scrollbar {
+    display: none;
+  }
 
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {

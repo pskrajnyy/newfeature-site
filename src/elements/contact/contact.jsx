@@ -2,6 +2,7 @@ import React, { Component } from "react";
 import { FiHeadphones, FiMail } from "react-icons/fi";
 import {FaMapMarkedAlt} from 'react-icons/fa';
 import * as emailjs from 'emailjs-com';
+import autosize from "autosize";
 
 class Contact extends Component{
     constructor(props){
@@ -16,6 +17,11 @@ class Contact extends Component{
             error: false,
         };
     }
+
+    componentDidMount() {
+        this.textarea.focus();
+        autosize(this.textarea);
+      }
 
     formSubmit() {
         if (this.state.rnName === '' || this.state.rnEmail === '' || this.state.rnSubject === '' || this.state.rnPhone === '' || this.state.rnMessage === '') {
@@ -130,8 +136,10 @@ class Contact extends Component{
                                     </label>
                                     <label htmlFor="item06">
                                         <textarea
+                                            style={{overflow:'auto', resize: 'none'}}
                                             type="text"
                                             id="item06"
+                                            ref={c => (this.textarea = c)}
                                             name="message"
                                             value={this.state.rnMessage}
                                             onChange={(e)=>{this.setState({rnMessage: e.target.value});}}
